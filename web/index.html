@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat Socket - Web UI</title>
+    <link rel="stylesheet" href="/web/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">Chat Socket</div>
+
+        <div class="controls">
+          <label class="field">
+            <span class="label">Name</span>
+            <input id="nameInput" type="text" value="web" autocomplete="nickname" />
+          </label>
+
+          <button id="connectBtn" class="btn primary">Connect</button>
+          <button id="disconnectBtn" class="btn" disabled>Disconnect</button>
+        </div>
+
+        <div class="status">
+          <span class="dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText">Disconnected</span>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </main>
+
+      <footer class="composer">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Nhập tin nhắn... (Enter để gửi, /list, @ten noi_dung, quit)"
+          disabled
+        />
+        <button id="sendBtn" class="btn primary" disabled>Send</button>
+      </footer>
+    </div>
+
+    <script src="/web/app.js"></script>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chat Socket - Web UI</title>
+    <link rel="stylesheet" href="/web/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">Chat Socket</div>
+
+        <div class="controls">
+          <label class="field">
+            <span class="label">Name</span>
+            <input id="nameInput" type="text" value="web" autocomplete="nickname" />
+          </label>
+
+          <button id="connectBtn" class="btn primary">Connect</button>
+          <button id="disconnectBtn" class="btn" disabled>Disconnect</button>
+        </div>
+
+        <div class="status">
+          <span class="dot" id="statusDot" aria-hidden="true"></span>
+          <span id="statusText">Disconnected</span>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </main>
+
+      <footer class="composer">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Nhập tin nhắn... (Enter để gửi, /list, @ten noi_dung, quit)"
+          disabled
+        />
+        <button id="sendBtn" class="btn primary" disabled>Send</button>
+      </footer>
+    </div>
+
+    <script src="/web/app.js"></script>
+  </body>
+</html>
